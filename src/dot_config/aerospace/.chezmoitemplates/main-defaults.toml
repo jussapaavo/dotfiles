@@ -1,3 +1,40 @@
+# List of workspaces that should stay alive even when they contain no windows,
+# even when they are invisible.
+# Fallback value (if you omit the key): persistent-workspaces = []
+persistent-workspaces = ['1', '2', '3', 'e', 's']
+
+on-window-detected = [
+    # Workspace E
+    { if = 'test %{app-bundle-id} = com.microsoft.Outlook', run = 'move-node-to-workspace e' },
+    { if = 'test %{app-bundle-id} = com.microsoft.teams2', run = 'move-node-to-workspace e' },
+    { if = 'test %{app-bundle-id} = com.tinyspeck.slackmacgap', run = 'move-node-to-workspace e' },
+
+    # Workspace S
+    { if = 'test %{app-bundle-id} = com.spotify.client', run = 'move-node-to-workspace s' },
+    { if = 'test %{app-bundle-id} = com.rambox', run = 'move-node-to-workspace s' },
+
+    # Workspace P
+    { if = 'test %{app-bundle-id} = com.brave.Browser', run = 'move-node-to-workspace p' },
+
+    # Floating layout
+    { if = 'test %{app-bundle-id} = com.apple.ActivityMonitor', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = com.apple.finder', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = com.apple.Safari', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = com.apple.iCal', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = com.apple.QuickTimePlayerX', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = com.apple.mail', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = com.apple.Notes', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = com.apple.reminders', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = com.1password.1password', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = com.mitchellh.ghostty', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = com.pioneerdj.rekordboxdj', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = com.daisydiskapp.DaisyDisk', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = com.getdropbox.dropbox', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = com.apple.ScreenContinuity', run = 'layout floating' },
+    { if = 'test %{app-name} ~= camera', run = 'layout floating' },
+    { if = 'test %{app-name} ~= telegram', run = 'layout floating' },
+]
+
 [workspace-to-monitor-force-assignment]
 1 = 'main'
 2 = 'main'
@@ -6,122 +43,3 @@
 5 = 'main'
 6 = 'main'
 s = ['built-in', 'secondary']
-
-# [[on-window-detected]]
-# if.app-id = 'com.apple.systempreferences'
-# if.app-name-regex-substring = 'settings'
-# if.window-title-regex-substring = 'substring'
-# if.workspace = 'workspace-name'
-# if.during-aerospace-startup = true
-# check-further-callbacks = true
-# run = ['layout floating', 'move-node-to-workspace S']  # The callback itself
-
-###
-# Assign Workspaces
-###
-
-# Workspace E
-
-[[on-window-detected]]
-if.app-id = 'com.microsoft.Outlook'
-run = 'move-node-to-workspace e'
-
-[[on-window-detected]]
-if.app-id = 'com.microsoft.teams2'
-run = 'move-node-to-workspace e'
-
-[[on-window-detected]]
-if.app-id = 'com.tinyspeck.slackmacgap'
-run = 'move-node-to-workspace e'
-
-# Workspace S
-
-[[on-window-detected]]
-if.app-id = 'com.spotify.client'
-run = 'move-node-to-workspace s'
-
-[[on-window-detected]]
-if.app-id = 'com.rambox'
-run = 'move-node-to-workspace s'
-
-# Workspace P
-
-[[on-window-detected]]
-if.app-id = 'com.brave.Browser'
-run = 'move-node-to-workspace p'
-
-###
-# Default to floating layout
-###
-
-[[on-window-detected]]
-if.app-id = 'com.apple.finder'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-id = 'com.apple.Safari'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-id = 'com.apple.iCal'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-id = 'com.apple.QuickTimePlayerX'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-id = 'com.apple.mail'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-id = 'com.apple.Notes'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-id = 'com.apple.reminders'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-id = 'com.1password.1password'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-id = 'com.mitchellh.ghostty'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-name-regex-substring = 'notes'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-id = 'com.pioneerdj.rekordboxdj'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-name-regex-substring = 'camera'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-name-regex-substring = 'telegram'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-name-regex-substring = 'dicord'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-name-regex-substring = 'discord'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-id = 'com.daisydiskapp.DaisyDisk'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-id = 'com.getdropbox.dropbox'
-run = 'layout floating'
-
-[[on-window-detected]]
-if.app-id = 'com.apple.ScreenContinuity'
-run = 'layout floating'

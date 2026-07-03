@@ -3,7 +3,7 @@ esc = ['reload-config', 'mode main']
 
 # Layout management
 shift-f = 'fullscreen'
-shift-r = 'flatten-workspace-tree'
+shift-r = 'flatten-workspace-tree; layout accordion'
 
 shift-l = 'layout floating tiling'
 shift-t = 'layout tiles horizontal vertical'

@@ -28,7 +28,7 @@ cmd-alt-ctrl-o = 'mode organize'
 
 cmd-alt-ctrl-f = 'fullscreen'
 cmd-alt-ctrl-shift-f = 'fullscreen'
-cmd-alt-ctrl-shift-r = 'flatten-workspace-tree'
+cmd-alt-ctrl-shift-r = ['flatten-workspace-tree', 'layout --root accordion']
 
 # See: https://nikitabobko.github.io/AeroSpace/commands#layout
 cmd-alt-ctrl-l = 'layout floating tiling'
