@@ -1,1 +1,3 @@
+{{ if (eq .chezmoi.os "darwin") -}}
 {{ .chezmoi.homeDir }}/.config/opencode/skills
+{{- end -}}

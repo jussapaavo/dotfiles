@@ -4,33 +4,38 @@
 *.deb
 
 {{- if ne .chezmoi.os "darwin" }}
-.hammerspoon/
-.hammerspoon/**/*
-.config/dbt/
-.config/dbt/**/*
-.config/ghostty/
-.config/ghostty/**/*
-.config/helix/
-.config/helix/**/*
-.config/kanata/
-.config/kanata/**/*
-.config/kanata-tray/
-.config/kanata-tray/**/*
-.config/kitty/
-.config/kitty/**/*
-.config/unison/
-.config/unison/**/*
-.config/zsh/plugins/aws/
-.config/zsh/plugins/aws/**/*
-.config/zsh/plugins/gcloud/
-.config/zsh/plugins/gcloud/**/*
-.config/zsh/plugins/python/
-.config/zsh/plugins/python/**/*
+.copilot
+.hammerspoon
+.kiro
+Library
+
+.config/aerospace
+.config/dbt
+.config/ghostty
+.config/helix
+.config/kanata
+.config/kanata-tray
+.config/kitty
+.config/unison
+.config/opencode
+.config/ruff
+.config/sketchybar
+.config/television
+.config/unison
+.config/worktrunk
+
+.config/zsh/plugins/aws
+.config/zsh/plugins/dbt
+.config/zsh/plugins/gcloud
+.config/zsh/plugins/obsidian
+.config/zsh/plugins/python
+.config/zsh/plugins/rancher
+.config/zsh/plugins/snowflake
+.config/zsh/plugins/television
 {{- end }}
 
 {{- if ne .chezmoi.hostname "a0d7b954-ssh" }}
-.config/zsh/plugins/ha/
-.config/zsh/plugins/ha/**/*
+.config/zsh/plugins/ha
 {{- end }}
 
 {{- if ne .chezmoi.os "linux" }}

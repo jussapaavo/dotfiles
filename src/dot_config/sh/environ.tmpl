@@ -7,8 +7,8 @@
 
 # Apps
 export BAT_THEME='Monokai Extended'
-export UNISON=$XDG_CONFIG_HOME/unison
 {{- if eq .chezmoi.os "darwin" }}
+export UNISON=$XDG_CONFIG_HOME/unison
 export FZF_DEFAULT_COMMAND='fd --type f --hidden --follow --exclude .git'
 {{- else }}
 export FZF_DEFAULT_OPTS='--walker=file,follow,hidden --walker-skip=.git'
