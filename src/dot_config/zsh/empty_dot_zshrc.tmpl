@@ -50,6 +50,11 @@ source ${ZIM_HOME}/init.zsh
 unalias gh {{- /* Revert alias from zimfw git plugin */}}
 source ~/.config/sh/aliases
 
+{{ if (eq .chezmoi.os "darwin") -}}
+# Init worktrees cli
+if command -v wt >/dev/null 2>&1; then eval "$(command wt config shell init zsh)"; fi
+{{- end }}
+
 {{/*
 # Init Powerlevel10k prompt
 # To customize prompt, run `p10k configure` or edit $ZDOTDIR/p10k.zsh.

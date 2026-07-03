@@ -41,7 +41,7 @@ alias jn='jupyter notebook'
 {{- end }}
 
 # Git
-alias gril='git rebase -i $(git merge-base HEAD main)'           {{- /* git rebase all commits after branching our of main */}}
+alias gril='git rebase -i $(git merge-base HEAD origin/HEAD)'    {{- /* git rebase all commits after branching our of main */}}
 alias gdo='git diff "origin/$(git rev-parse --abbrev-ref HEAD)"' {{- /* git diff local branch against origin */}}
 alias amend='git add . && git commit -a --amend --no-edit'
 alias force='git push --force-with-lease origin'

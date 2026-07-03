@@ -1,0 +1,22 @@
+worktree-path = "{{ repo_path }}/../{{ repo }}.{{ branch | sanitize }}"
+skip-commit-generation-prompt = true
+
+[step.copy-ignored]
+exclude = [
+    # General
+    "._*",
+    ".DS_Store",
+    "*.log",
+    "logs/",
+    # Python
+    ".venv/",
+    ".pytest_cache",
+    ".ruff_cache",
+    # Infra
+    "**/.terragrunt-cache/",
+    "**/.terraform",
+    "*.tfstate",
+    "*.tfstate.*",
+]
+
+[projects]

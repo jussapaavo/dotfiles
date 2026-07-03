@@ -90,4 +90,14 @@ agent-skills-terraform:
     - "*/references/**"
     - "*/SKILL.md"
   refreshPeriod: 168h
+
+agent-skills-worktrunk:
+  targetPath: ".config/opencode/skills"
+  type: archive
+  url: "https://github.com/max-sixty/worktrunk/archive/refs/heads/main.tar.gz"
+  exact: true
+  stripComponents: 2
+  include:
+    - "*/skills/**"
+  refreshPeriod: 168h
 {{ end -}}
