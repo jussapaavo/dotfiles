@@ -1,0 +1,13 @@
+[custom_theme]
+base = "midnight"
+label = "Moonfly"
+accent = "#80a0ff"     # moonfly blue (palette 4)
+panel = "#323437"      # moonfly panel surface (palette 0)
+noteBorder = "#ae81ff" # moonfly violet (palette 13)
+
+[custom_theme.syntax]
+keyword = "#cf87e8"  # moonfly keywords - magenta (palette 5)
+string = "#8cc85f"   # moonfly strings - green (palette 2)
+comment = "#949494"  # moonfly comments - grey (palette 8)
+operator = "#79dac8" # moonfly operators - cyan (palette 6)
+variable = "#bdbdbd" # moonfly foreground

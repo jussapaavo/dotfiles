@@ -1,0 +1,13 @@
+[custom_theme]
+base = "midnight"
+label = "Ayu Dark"
+accent = "#ffb454"     # ayu signature orange (palette 11)
+panel = "#1e232b"      # ayu panel surface (palette 0)
+noteBorder = "#d2a6ff" # ayu purple (palette 13)
+
+[custom_theme.syntax]
+keyword = "#ffb454"  # ayu keywords - orange (palette 11)
+string = "#aad94c"   # ayu strings - green (palette 10)
+comment = "#686868"  # ayu comments - muted grey (palette 8)
+operator = "#f9af4f" # ayu operators - amber (palette 3)
+variable = "#bfbdb6" # ayu foreground

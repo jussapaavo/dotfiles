@@ -13,6 +13,7 @@ Library
 .config/dbt
 .config/ghostty
 .config/helix
+.config/hunk
 .config/kanata
 .config/kanata-tray
 .config/kitty

@@ -27,7 +27,11 @@
   defaultBranch = main
 
 [core]
+  {{- if (eq .chezmoi.os "darwin") }}
+  pager = hunk pager
+  {{- else }}
   pager = delta
+  {{- end }}
   excludesfile = {{ .chezmoi.homeDir }}/.config/git/ignore
 
 [delta]

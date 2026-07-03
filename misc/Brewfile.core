@@ -21,6 +21,7 @@ brew 'direnv'     # Envvar management
 brew 'git-delta'  # Better diffs
 brew 'grep'       # Global Regural Expression Print
 brew 'helix'      # Modern text editor
+brew 'hunk'       # Better diffs
 brew 'just'       # Code-snippet runner
 brew 'node'       # Node.js and npm
 brew 'nvim'
