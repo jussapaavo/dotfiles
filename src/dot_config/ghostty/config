@@ -25,7 +25,7 @@ shell-integration-features = true
 shell-integration-features = no-ssh-env
 
 # Quick Terminal
-quick-terminal-position = right
+quick-terminal-position = bottom
 keybind = global:alt+§=toggle_quick_terminal
 
 # MacOS like movements
