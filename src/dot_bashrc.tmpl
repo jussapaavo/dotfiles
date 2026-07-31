@@ -1,10 +1,2 @@
 source ~/.config/sh/environ
 source ~/.config/sh/aliases
-
-{{ if (eq .chezmoi.os "darwin") -}}
-# Init Google Cloud SDK completions
-source "$(brew --prefix)/share/google-cloud-sdk/path.bash.inc"
-
-# Init worktrees cli
-if command -v wt >/dev/null 2>&1; then eval "$(command wt config shell init bash)"; fi
-{{- end }}
