@@ -37,6 +37,7 @@ zmodule ohmyzsh/ohmyzsh --root plugins/direnv
 zmodule {{ .chezmoi.homeDir }}/.config/zsh/plugins/options
 zmodule {{ .chezmoi.homeDir }}/.config/zsh/plugins/better-cd
 zmodule {{ .chezmoi.homeDir }}/.config/zsh/plugins/zoxide
+zmodule {{ .chezmoi.homeDir }}/.config/zsh/plugins/yazi
 {{ if eq .chezmoi.os "darwin" -}}
 zmodule {{ .chezmoi.homeDir }}/.config/zsh/plugins/atuin
 zmodule {{ .chezmoi.homeDir }}/.config/zsh/plugins/aws
