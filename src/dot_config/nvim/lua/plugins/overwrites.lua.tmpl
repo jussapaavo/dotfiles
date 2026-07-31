@@ -11,4 +11,18 @@ return {
     -- Replace lueline with statusline
     { "nvim-lualine/lualine.nvim", enabled = false },
     { "nvim-mini/mini.statusline", version = '*' },
+    {{- if and (eq .chezmoi.os "linux") (eq .chezmoi.osRelease.id "alpine") }}
+    -- Use the system lua-language-server (musl build) instead of Mason's
+    {
+        "neovim/nvim-lspconfig",
+        opts = {
+            servers = {
+                lua_ls = {
+                    -- skip Mason install; lspconfig finds lua-language-server on $PATH
+                    mason = false,
+                },
+            },
+        },
+    },
+    {{- end }}
 }
