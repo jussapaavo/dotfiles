@@ -3,13 +3,12 @@
 .justfile
 *.ignore
 .envrc*
-.apm
-.apm/**/*
 .ruff_cache
 node_modules
 .config
 .worktrees
 .worktreeinclude
+.agents/skills
 
 {{ if (eq .chezmoi.os "darwin") -}}
 ### macOS ###
