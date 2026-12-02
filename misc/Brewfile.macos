@@ -4,23 +4,22 @@ tap "FelixKratz/formulae"
 brew 'ffmpeg'         # Better audio and video handling
 brew 'httpie'
 brew 'mas'            # Mac App Store manager
+brew 'mole'           # Optimize MacOS
 brew 'trash'          # Manage the Trash bin
 brew 'wakeonlan'
+brew 'defuddle'       # Clip web pages as markdown
 
 # Development
 brew 'awscli'         # Official AWS command-line interface
-brew 'flake8'         # Python linting
 brew 'gh'             # GitHub CLI
 brew 'gitlint'        # Commit linting
 brew 'hub'            # GitHub CLI extensions
-brew 'hugo'           # Build static websites from markdown files
 brew 'ollama'         # Run local LLM models
 brew 'terragrunt'
 cask 'google-cloud-sdk'
 
 # UI/UX Mods
 brew 'borders'        # Requires FelixKratz/formulae
-brew 'sketchybar'     # Requires FelixKratz/formulae
 cask 'nikitabobko/tap/aerospace'
 cask 'betterdisplay'
 cask 'bettermouse'
@@ -38,6 +37,7 @@ cask 'avast-security'
 cask 'brave-browser'
 cask 'discord'
 cask 'dropbox'
+cask 'finetune'       # Sound mixer & EQ
 cask 'firefox'
 cask 'google-chrome'
 cask 'gpg-suite'
@@ -50,6 +50,7 @@ cask 'pearcleaner'
 cask 'pronotes'
 cask 'rancher'        # Open-source container management
 cask 'slack'
+cask 'vorssaint'      # Utilities bundle
 cask 'xld'            # Lossless audio conversion
 cask 'zoom'
 
