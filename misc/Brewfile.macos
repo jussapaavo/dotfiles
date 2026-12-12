@@ -55,10 +55,7 @@ cask 'xld'            # Lossless audio conversion
 cask 'zoom'
 
 # Finder Quicklook
-cask 'apparency'        # Show better app info
-cask 'qlmarkdown'       # Preview markdown files
-cask 'qlstephen'        # Preview text files without extension
-cask 'quicklook-json'   # Preview json files
+cask 'apparency'      # Show better app info
 cask 'syntax-highlight', args: { no_quarantine: true }
 
 # Fonts
